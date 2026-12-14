@@ -9,7 +9,7 @@ edition = "2024"
 anyhow = "1.0.104"
 chrono = "0.4.45"
 dotenvy = "0.15.7"
-itertools = "0.15.0"
+itertools = "0.16.0"
 log = "0.4.27"
 sea-orm = { version = "2.0.4", features = ["sqlx-postgres", "runtime-tokio-rustls", "macros", "with-chrono"] }
 serenity = { version = "0.12.5", features = ["default", "collector"] }
